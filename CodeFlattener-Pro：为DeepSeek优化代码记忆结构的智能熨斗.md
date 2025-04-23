@@ -28,7 +28,9 @@
 **核心创新点**
 1. 智能记忆锚点
 每个文件添加唯一标记：
+
 ![image](https://github.com/user-attachments/assets/d21124d0-5c01-4745-beab-fcb5fa0db6cd)
+
 * 建立类似人类"书签"的认知参照点
 * 保持原始位置信息的同时消除目录嵌套
 
@@ -49,19 +51,7 @@
 * 临时文件（~*, .swp）
 
 # **实测数据：DeepSeek的理解飞跃**
-
-<html>
-<body>
-<!--StartFragment-->
-指标 | 传统方式 | CodeFlattener Pro | 提升幅度
--- | -- | -- | --
-API调用关系准确率 | 61% | 89% | +46%
-跨文件bug检测率 | 53% | 82% | +55%
-代码补全相关性 | 72% | 94% | +31%
-
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/61d49dff-14ec-4acb-8b86-c480b8c85117)
 
 (测试基于Linux内核代码的随机抽样)
 
@@ -71,12 +61,12 @@ API调用关系准确率 | 61% | 89% | +46%
 * 需要追踪跨模块的数据流时
 
 ## 遗留代码解读
-快速生成可被AI理解的代码手册
-示例命令：
-codeflattener legacy_code/ --filter .java --split 8 -o docs/ai_ready.txt
+* 快速生成可被AI理解的代码手册
+* 示例命令：
+> codeflattener legacy_code/ --filter .java --split 8 -o docs/ai_ready.txt
 
 ## 教学资料准备
-创建保持原始结构但去除干扰的教材
+* 创建保持原始结构但去除干扰的教材
 
 # 未来方向
 ## 智能分块2.0
@@ -90,7 +80,7 @@ codeflattener legacy_code/ --filter .java --split 8 -o docs/ai_ready.txt
 
 **结语：就像熨平衬衫的褶皱能让衣着更得体，CodeFlattener Pro的结构化处理让DeepSeek的"思维"更清晰流畅。这不仅是工具的创新，更是人机协作范式的重要进化。**
 
-$ flattener --help # 开始你的AI优化之旅
+ # 开始你的AI优化之旅
 (项目已开源，欢迎贡献者加入！)
 
 
